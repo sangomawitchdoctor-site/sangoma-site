@@ -116,16 +116,63 @@ Confidential Consultations • In-Person & Distance Guidance • Rooted in Ugand
   </div>
 </section>
 
-<section id="contact" class="py-24 px-6 max-w-5xl mx-auto text-center">
-  <span class="text-royal font-semibold tracking-[0.2em] uppercase text-xs">Get In Touch</span>
-  <h2 class="font-serif text-4xl md:text-5xl font-bold text-obsidian mt-3 mb-6">Book a Confidential Consultation</h2>
-  <p class="text-charcoal/70 max-w-xl mx-auto mb-12">Reach out directly via WhatsApp, phone, or email. All inquiries are treated with strict privacy.</p>
-  <div class="grid md:grid-cols-3 gap-6 mb-12 text-left">
-    <div class="bg-white p-6 rounded-2xl border border-royal/20 text-center"><span class="text-royal text-2xl">📱</span><h4 class="font-serif font-bold text-obsidian text-lg mt-2 mb-1">WhatsApp</h4><a href="https://wa.me/256782529295" target="_blank" class="text-sm text-charcoal/80 hover:text-royal">+256 782 529 295</a></div>
-    <div class="bg-white p-6 rounded-2xl border border-royal/20 text-center"><span class="text-royal text-2xl">📞</span><h4 class="font-serif font-bold text-obsidian text-lg mt-2 mb-1">Direct Call</h4><a href="tel:+256782529295" class="text-sm text-charcoal/80 hover:text-royal">+256 782 529 295</a></div>
-    <div class="bg-white p-6 rounded-2xl border border-royal/20 text-center"><span class="text-royal text-2xl">✉️</span><h4 class="font-serif font-bold text-obsidian text-lg mt-2 mb-1">Email</h4><a href="mailto:sangomawitchdoctor@gmail.com" class="text-sm text-charcoal/80 hover:text-royal break-all">sangomawitchdoctor@gmail.com</a></div>
+<section id="contact" class="py-24 px-6 max-w-5xl mx-auto">
+  <div class="text-center mb-12">
+    <span class="text-royal font-semibold tracking-[0.2em] uppercase text-xs">Get In Touch</span>
+    <h2 class="font-serif text-4xl md:text-5xl font-bold text-obsidian mt-3 mb-4">Book a Confidential Consultation</h2>
+    <p class="text-charcoal/70 max-w-xl mx-auto">Fill out the form below and send it directly via WhatsApp, or reach out using the contact details.</p>
   </div>
-  <a href="https://wa.me/256782529295" target="_blank" class="bg-obsidian text-royal border border-royal font-bold tracking-wider uppercase text-sm px-10 py-4 rounded-full hover:bg-royal hover:text-obsidian transition inline-block">Message on WhatsApp</a>
+
+  <div class="grid md:grid-cols-2 gap-10 items-start">
+    <form id="bookingForm" class="bg-white p-8 rounded-2xl border border-royal/25 shadow-sm space-y-5">
+      <div>
+        <label class="block text-sm font-semibold text-obsidian mb-1">Your Name</label>
+        <input type="text" id="name" required placeholder="e.g., John Okello" class="w-full border border-royal/30 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-royal bg-ivory/40">
+      </div>
+      <div>
+        <label class="block text-sm font-semibold text-obsidian mb-1">Phone / WhatsApp</label>
+        <input type="tel" id="phone" required placeholder="e.g., +256 7XX XXX XXX" class="w-full border border-royal/30 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-royal bg-ivory/40">
+      </div>
+      <div>
+        <label class="block text-sm font-semibold text-obsidian mb-1">Service Needed</label>
+        <select id="service" class="w-full border border-royal/30 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-royal bg-ivory/40">
+          <option>Herbal Medicine & Natural Wellness</option>
+          <option>Spiritual Cleansing & Protection</option>
+          <option>Ancestral Guidance & Clarity</option>
+          <option>Family & Relationship Healing</option>
+          <option>Protection & Prosperity Rituals</option>
+          <option>Community Ceremonies & Rites</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-sm font-semibold text-obsidian mb-1">Message</label>
+        <textarea id="message" rows="4" placeholder="Briefly describe what you need help with..." class="w-full border border-royal/30 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-royal bg-ivory/40"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-obsidian text-royal border border-royal font-bold tracking-wider uppercase text-sm py-4 rounded-full hover:bg-royal hover:text-obsidian transition">
+        Send via WhatsApp
+      </button>
+      <p class="text-xs text-charcoal/60 text-center">Your information is kept strictly confidential.</p>
+    </form>
+
+    <div class="space-y-4">
+      <div class="bg-white p-6 rounded-2xl border border-royal/20">
+        <h4 class="font-serif font-bold text-obsidian text-lg mb-1">WhatsApp</h4>
+        <a href="https://wa.me/256782529295" target="_blank" class="text-sm text-royal hover:underline">+256 782 529 295</a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-royal/20">
+        <h4 class="font-serif font-bold text-obsidian text-lg mb-1">Direct Call</h4>
+        <a href="tel:+256782529295" class="text-sm text-royal hover:underline">+256 782 529 295</a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-royal/20">
+        <h4 class="font-serif font-bold text-obsidian text-lg mb-1">Email</h4>
+        <a href="mailto:sangomawitchdoctor@gmail.com" class="text-sm text-royal hover:underline break-all">sangomawitchdoctor@gmail.com</a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-royal/20">
+        <h4 class="font-serif font-bold text-obsidian text-lg mb-1">Location</h4>
+        <p class="text-sm text-charcoal/70">Kampala, Uganda • In-person & Distance Consultations</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <footer class="bg-obsidian text-ivory/60 py-16 px-6 border-t border-royal/20 text-center">
@@ -135,6 +182,19 @@ Confidential Consultations • In-Person & Distance Guidance • Rooted in Ugand
     <div class="border-t border-ivory/10 pt-6 text-xs tracking-wider">&copy; 2026 Sangoma Witchdoctor. All rights reserved. • Uganda</div>
   </div>
 </footer>
+
+<script>
+  document.getElementById('bookingForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const service = document.getElementById('service').value;
+    const message = document.getElementById('message').value.trim();
+
+    const text = `Hello Sangoma Witchdoctor,%0A%0AMy name is ${encodeURIComponent(name)}.%0APhone: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0A%0A${encodeURIComponent(message)}`;
+    window.open(`https://wa.me/256782529295?text=${text}`, '_blank');
+  });
+</script>
 
 </body>
 </html>
